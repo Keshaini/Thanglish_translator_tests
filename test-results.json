@@ -1,0 +1,1909 @@
+{
+  "config": {
+    "configFile": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\playwright.config.js",
+    "rootDir": "D:/SLIIT Uni/Y3S1/ITPM - IT3040/Week 01/Thanglish_translator_tests/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/SLIIT Uni/Y3S1/ITPM - IT3040/Week 01/Thanglish_translator_tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/SLIIT Uni/Y3S1/ITPM - IT3040/Week 01/Thanglish_translator_tests/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "positive_functional.spec.js",
+      "file": "positive_functional.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Positive Functional Tests - Thanglish to Tamil",
+          "file": "positive_functional.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Pos_Fun_0001: Convert a short daily greeting phrase",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 42285,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:31:53.834Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-f6340-short-daily-greeting-phrase-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-7ac29ba3b2046abb0a28",
+              "file": "positive_functional.spec.js",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0002: Convert simple present tense sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30537,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 28
+                          },
+                          "message": "Error: page.waitForLoadState: Test timeout of 30000ms exceeded.\n\n\u001b[0m \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m   \u001b[90m// Test Case: Pos_Fun_0001 - Simple greeting\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:28:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:32:39.011Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7a557-mple-present-tense-sentence-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7a557-mple-present-tense-sentence-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7a557-mple-present-tense-sentence-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-5e5ee2f74b04ad9ea6e3",
+              "file": "positive_functional.spec.js",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0003: Convert a polite request",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 43548,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:33:11.837Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-46153-03-Convert-a-polite-request-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-b500adad36e1502e62b4",
+              "file": "positive_functional.spec.js",
+              "line": 62,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0004: Convert compound sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 36668,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:33:57.245Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-e9924-4-Convert-compound-sentence-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-e9924-4-Convert-compound-sentence-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-e9924-4-Convert-compound-sentence-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-e1a44379f7220f22b4df",
+              "file": "positive_functional.spec.js",
+              "line": 74,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0005: Convert negative sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 26984,
+                      "error": {
+                        "message": "TypeError: Cannot read properties of undefined (reading 'split')",
+                        "stack": "TypeError: Cannot read properties of undefined (reading 'split')\n    at getTamilOutput (D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:12:32)\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:93:26",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 32,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m100\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   \u001b[36mconst\u001b[39m words \u001b[33m=\u001b[39m thanglishInput\u001b[33m.\u001b[39msplit(\u001b[32m' '\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   \n \u001b[90m 14 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m word \u001b[36mof\u001b[39m words) {\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m inputElement\u001b[33m.\u001b[39mtype(word)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 32,
+                            "line": 12
+                          },
+                          "message": "TypeError: Cannot read properties of undefined (reading 'split')\n\n\u001b[0m \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m100\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   \u001b[36mconst\u001b[39m words \u001b[33m=\u001b[39m thanglishInput\u001b[33m.\u001b[39msplit(\u001b[32m' '\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   \n \u001b[90m 14 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m word \u001b[36mof\u001b[39m words) {\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m inputElement\u001b[33m.\u001b[39mtype(word)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at getTamilOutput (D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:12:32)\u001b[22m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:93:26\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:34:35.827Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7bf34-5-Convert-negative-sentence-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7bf34-5-Convert-negative-sentence-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7bf34-5-Convert-negative-sentence-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 32,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-40d01da0a41fa8f90ee3",
+              "file": "positive_functional.spec.js",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0006: Convert imperative command",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 36232,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:35:05.083Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-3b724--Convert-imperative-command-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-3b724--Convert-imperative-command-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-ece8e911a3f369580cb0",
+              "file": "positive_functional.spec.js",
+              "line": 98,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0007: Convert past tense sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 44351,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:35:43.365Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-8889c-Convert-past-tense-sentence-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-b7623f835984d33902f2",
+              "file": "positive_functional.spec.js",
+              "line": 110,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0008: Convert future tense sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 38061,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:36:30.266Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-c4118-nvert-future-tense-sentence-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-c4118-nvert-future-tense-sentence-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-39a032d9885decee9041",
+              "file": "positive_functional.spec.js",
+              "line": 122,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0009: Convert sentence with English technical terms",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 35976,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:10.132Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-4acfb-ith-English-technical-terms-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-4acfb-ith-English-technical-terms-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-5506d08726f346a8f40e",
+              "file": "positive_functional.spec.js",
+              "line": 134,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0010: Convert plural pronoun sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 43300,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:37:47.699Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-5c88f-ert-plural-pronoun-sentence-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-d9bc3df67b71d68a09c4",
+              "file": "positive_functional.spec.js",
+              "line": 146,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0011: Convert interrogative question form",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 43153,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:38:33.085Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-fba1c-interrogative-question-form-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-decced60bd4cc22bce44",
+              "file": "positive_functional.spec.js",
+              "line": 158,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0012: Convert complex conditional sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 43158,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:39:18.527Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-f4668-omplex-conditional-sentence-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-acb8a1a1042a62eac9b3",
+              "file": "positive_functional.spec.js",
+              "line": 170,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0013: Convert common Tamil greeting",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 43285,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:40:03.671Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7de18-nvert-common-Tamil-greeting-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-55bd5f3306404ea3e21f",
+              "file": "positive_functional.spec.js",
+              "line": 182,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0014: Convert polite request with dayavu",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30639,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 28
+                          },
+                          "message": "Error: page.waitForLoadState: Test timeout of 30000ms exceeded.\n\n\u001b[0m \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m   \u001b[90m// Test Case: Pos_Fun_0001 - Simple greeting\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:28:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:40:48.919Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-d1058--polite-request-with-dayavu-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-d1058--polite-request-with-dayavu-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-d1058--polite-request-with-dayavu-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-4795aef6e6b5130d145b",
+              "file": "positive_functional.spec.js",
+              "line": 194,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0015: Convert informal command",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30782,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "Error: page.goto: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:21.851Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-9b74b-15-Convert-informal-command-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-9b74b-15-Convert-informal-command-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-9b74b-15-Convert-informal-command-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-f1416648bb42eca19ee6",
+              "file": "positive_functional.spec.js",
+              "line": 206,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0016: Convert common daily expression",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 35660,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:41:54.753Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-c1f59-ert-common-daily-expression-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-c1f59-ert-common-daily-expression-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-0fdeee258765e433a385",
+              "file": "positive_functional.spec.js",
+              "line": 218,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0017: Convert multi-word expression",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 45081,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:42:32.789Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-b87de-nvert-multi-word-expression-chromium\\video.webm"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-5f15ff250deaf48ac11a",
+              "file": "positive_functional.spec.js",
+              "line": 230,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0018: Convert repeated word expression",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 26441,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 16,
+                          "line": 27
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "Error: page.goto: net::ERR_CONNECTION_TIMED_OUT at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:43:20.436Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-db3cb-rt-repeated-word-expression-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-db3cb-rt-repeated-word-expression-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-db3cb-rt-repeated-word-expression-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 16,
+                        "line": 27
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-ef0172853dfbc1735837",
+              "file": "positive_functional.spec.js",
+              "line": 242,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0019: Convert negation sentence",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 42920,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:43:49.374Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-9306e-9-Convert-negation-sentence-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-9306e-9-Convert-negation-sentence-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-232d7d6d4fb6ea09c15e",
+              "file": "positive_functional.spec.js",
+              "line": 254,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0020: Convert affirmative response",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 40951,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_NETWORK_CHANGED at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_NETWORK_CHANGED at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 16,
+                          "line": 27
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "Error: page.goto: net::ERR_NETWORK_CHANGED at https://tamil.changathi.com/\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:44:35.718Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-dac86-onvert-affirmative-response-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-dac86-onvert-affirmative-response-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-dac86-onvert-affirmative-response-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 16,
+                        "line": 27
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-bc2caf7614b2550ec80d",
+              "file": "positive_functional.spec.js",
+              "line": 266,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0021: Convert sentence with English place name",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 20,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 35616,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:45:28.602Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-bc61c-nce-with-English-place-name-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-bc61c-nce-with-English-place-name-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-5ff086adf37ba7a25cd8",
+              "file": "positive_functional.spec.js",
+              "line": 278,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0022: Convert sentence with technical terms",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 21,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 37293,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:46:08.299Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-4e3de-ntence-with-technical-terms-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-4e3de-ntence-with-technical-terms-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-99a72979831d5220cb66",
+              "file": "positive_functional.spec.js",
+              "line": 290,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0023: Convert sentence with currency",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 22,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25269,
+                      "error": {
+                        "message": "TypeError: Cannot read properties of undefined (reading 'split')",
+                        "stack": "TypeError: Cannot read properties of undefined (reading 'split')\n    at getTamilOutput (D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:12:32)\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:309:26",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 32,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m100\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   \u001b[36mconst\u001b[39m words \u001b[33m=\u001b[39m thanglishInput\u001b[33m.\u001b[39msplit(\u001b[32m' '\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   \n \u001b[90m 14 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m word \u001b[36mof\u001b[39m words) {\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m inputElement\u001b[33m.\u001b[39mtype(word)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 32,
+                            "line": 12
+                          },
+                          "message": "TypeError: Cannot read properties of undefined (reading 'split')\n\n\u001b[0m \u001b[90m 10 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m100\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   \u001b[36mconst\u001b[39m words \u001b[33m=\u001b[39m thanglishInput\u001b[33m.\u001b[39msplit(\u001b[32m' '\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m   \n \u001b[90m 14 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m word \u001b[36mof\u001b[39m words) {\n \u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m inputElement\u001b[33m.\u001b[39mtype(word)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at getTamilOutput (D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:12:32)\u001b[22m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:309:26\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:46:49.500Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7d1d0-vert-sentence-with-currency-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7d1d0-vert-sentence-with-currency-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-7d1d0-vert-sentence-with-currency-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 32,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-d948611fc244ca8e29da",
+              "file": "positive_functional.spec.js",
+              "line": 302,
+              "column": 3
+            },
+            {
+              "title": "Pos_Fun_0024: Convert sentence with punctuation",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 23,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 36727,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8",
+                        "location": {
+                          "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                          "column": 8,
+                          "line": 25
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 8,
+                            "line": 25
+                          },
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 23 |\u001b[39m   }\n \u001b[90m 24 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:25:8\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                            "column": 16,
+                            "line": 27
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://tamil.changathi.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 25 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 26 |\u001b[39m     \u001b[90m// Navigate to the Thanglish translator website\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://tamil.changathi.com/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'networkidle'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\u001b[0m\n\u001b[2m    at D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-01-31T10:47:19.185Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-184f2-t-sentence-with-punctuation-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\test-results\\positive_functional-Positi-184f2-t-sentence-with-punctuation-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\SLIIT Uni\\Y3S1\\ITPM - IT3040\\Week 01\\Thanglish_translator_tests\\tests\\positive_functional.spec.js",
+                        "column": 8,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fa97e9ca8be96b3b28e3-62c86d86f034cffae01e",
+              "file": "positive_functional.spec.js",
+              "line": 314,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T10:31:52.076Z",
+    "duration": 966226.782,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 24,
+    "flaky": 0
+  }
+}

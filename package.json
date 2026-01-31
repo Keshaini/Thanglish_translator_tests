@@ -1,0 +1,17 @@
+{
+  "name": "thanglish_translator_tests",
+  "version": "1.0.0",
+  "main": "selector_finder.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.0.10"
+  }
+}
